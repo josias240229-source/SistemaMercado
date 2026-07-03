@@ -3,7 +3,7 @@ from tkinter import ttk, messagebox
 from difflib import get_close_matches
 import sqlite3
 import os
-
+#apenas um teste de commit
 # ==========================================
 # BANCO DE DADOS (SQLite)
 # ==========================================
